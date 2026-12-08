@@ -4,10 +4,10 @@
 
 An installable local-agent package for Windows, built on the
 open-source [OpenClaw](https://openclaw.ai) framework (MIT). The agent
-lives on your own computer — your files, your programs, your terminal —
+lives on your own computer, your files, your programs, your terminal.
 with a free local model (Ollama) by default and no account required.
 
-**Start with [README-FIRST.md](README-FIRST.md)** — the straight
+**Start with [README-FIRST.md](README-FIRST.md)**, the straight
 answer on what this is, what it is not, and how installation works.
 
 ## Contents
@@ -27,7 +27,7 @@ STRONG-OPTIONS.md               Model strength options, honestly priced
 
 ## Privacy shape
 
-This public package carries **placeholders only** — no names, no phone
+This public package carries **placeholders only**, no names, no phone
 numbers, no remote-access IDs, no credentials. Fill in your own copies
 locally; never commit the filled versions.
 
