@@ -1,6 +1,8 @@
-![OVIA Harness](docs/banner.svg)
+![Ovia Inc — OVIA Harness banner](docs/banner.svg)
 
-# OVIA Harness — OpenClaw on your own PC
+Languages: English (this file) / [Français](README.fr.md) / [Español](README.es.md)
+
+# OVIA Harness: OpenClaw on your own PC
 
 An installable local-agent package for Windows, built on the
 open-source [OpenClaw](https://openclaw.ai) framework (MIT). The agent
